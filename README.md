@@ -50,7 +50,7 @@ car-people-counter\car-people-counter\output\
 
 ## ⚠️ Ограничения
 - Работает только с **фотографиями**.
-- Требуется Windows и интернет при первом запуске.
+- Требуется интернет при первом запуске.
 
 ## 👤 Автор
 - GitHub: [@scaysss](https://github.com/scaysss)
